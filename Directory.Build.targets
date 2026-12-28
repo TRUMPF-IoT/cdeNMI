@@ -15,8 +15,8 @@
 
 	<!-- System.Drawing.Common follows the runtime of the target framework: 10.0.x for net10.0, 11.0.x for net11.0 and newer -->
 	<PropertyGroup>
-		<cdeSystemDrawingCommonVersion>11.0.1</cdeSystemDrawingCommonVersion>
-		<cdeSystemDrawingCommonVersion Condition="'$(TargetFramework)' != '' AND $([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net11.0'))">11.0.0</cdeSystemDrawingCommonVersion>
+		<cdeSystemDrawingCommonVersion>10.0.13</cdeSystemDrawingCommonVersion>
+		<cdeSystemDrawingCommonVersion Condition="'$(TargetFramework)' != '' AND $([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net11.0'))">11.0.1</cdeSystemDrawingCommonVersion>
 	</PropertyGroup>
 
 	<!-- GitVersion-based auto-versioning -->
